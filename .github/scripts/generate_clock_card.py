@@ -81,7 +81,7 @@ def build() -> str:
   <rect width="1152" height="{start_y + grid_h + 62}" rx="14" fill="#05070d"/>
   <rect x="0.5" y="0.5" width="1151" height="{start_y + grid_h + 61}" rx="14" fill="none" stroke="#1f2937"/>
   <text x="30" y="46" fill="url(#hdr)" font-size="26" font-weight="700">WORLD CLOCK</text>
-  <text x="196" y="46" fill="#8b98ad" font-size="14">世界时钟 · 点击打开实时版（显示你的本地时间）→</text>
+  <text x="250" y="46" fill="#8b98ad" font-size="14">世界时钟 · 点击打开实时版（显示你的本地时间）→</text>
   <line x1="30" y1="66" x2="1122" y2="66" stroke="#1f2937"/>
   {''.join(cards)}
   <text x="30" y="{start_y + grid_h + 34}" fill="#4b5563" font-size="12">卡片每 10 分钟自动更新 · 生成于北京时间 {gen_time}</text>
