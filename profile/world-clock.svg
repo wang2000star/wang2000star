@@ -19,48 +19,48 @@
         <rect width="4" height="118" rx="2" fill="#7aa2f7"/>
         <text x="20" y="30" fill="#7aa2f7" font-size="14" font-weight="600">UTC</text>
         <text x="340" y="30" fill="#6b7280" font-size="12" text-anchor="end">UTC+00:00</text>
-        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">02:14:52</text>
-        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月2日 周三</text>
+        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">00:43:22</text>
+        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月3日 周四</text>
       </g>
       <g transform="translate(414,108)">
         <rect width="360" height="118" rx="12" fill="#111827" stroke="#1f2937"/>
         <rect width="4" height="118" rx="2" fill="#f7768e"/>
         <text x="20" y="30" fill="#f7768e" font-size="14" font-weight="600">北京</text>
         <text x="340" y="30" fill="#6b7280" font-size="12" text-anchor="end">UTC+08:00</text>
-        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">10:14:52</text>
-        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月2日 周三</text>
+        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">08:43:22</text>
+        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月3日 周四</text>
       </g>
       <g transform="translate(798,108)">
         <rect width="360" height="118" rx="12" fill="#111827" stroke="#1f2937"/>
         <rect width="4" height="118" rx="2" fill="#ff9e64"/>
         <text x="20" y="30" fill="#ff9e64" font-size="14" font-weight="600">东京</text>
         <text x="340" y="30" fill="#6b7280" font-size="12" text-anchor="end">UTC+09:00</text>
-        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">11:14:52</text>
-        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月2日 周三</text>
+        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">09:43:22</text>
+        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月3日 周四</text>
       </g>
       <g transform="translate(30,246)">
         <rect width="360" height="118" rx="12" fill="#111827" stroke="#1f2937"/>
         <rect width="4" height="118" rx="2" fill="#9ece6a"/>
         <text x="20" y="30" fill="#9ece6a" font-size="14" font-weight="600">伦敦</text>
         <text x="340" y="30" fill="#6b7280" font-size="12" text-anchor="end">UTC+00:00</text>
-        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">02:14:52</text>
-        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月2日 周三</text>
+        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">00:43:22</text>
+        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月3日 周四</text>
       </g>
       <g transform="translate(414,246)">
         <rect width="360" height="118" rx="12" fill="#111827" stroke="#1f2937"/>
         <rect width="4" height="118" rx="2" fill="#bb9af7"/>
         <text x="20" y="30" fill="#bb9af7" font-size="14" font-weight="600">纽约</text>
         <text x="340" y="30" fill="#6b7280" font-size="12" text-anchor="end">UTC-05:00</text>
-        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">21:14:52</text>
-        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月1日 周二</text>
+        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">19:43:22</text>
+        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月2日 周三</text>
       </g>
       <g transform="translate(798,246)">
         <rect width="360" height="118" rx="12" fill="#111827" stroke="#1f2937"/>
         <rect width="4" height="118" rx="2" fill="#2ac3de"/>
         <text x="20" y="30" fill="#2ac3de" font-size="14" font-weight="600">洛杉矶</text>
         <text x="340" y="30" fill="#6b7280" font-size="12" text-anchor="end">UTC-08:00</text>
-        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">18:14:52</text>
-        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月1日 周二</text>
+        <text x="20" y="76" fill="#f4f7fc" font-size="38" font-weight="700" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" letter-spacing="1">16:43:22</text>
+        <text x="20" y="102" fill="#8b98ad" font-size="12">2026年12月2日 周三</text>
       </g>
-  <text x="30" y="398" fill="#4b5563" font-size="12">卡片每 10 分钟自动更新 · 生成于北京时间 2026-12-02 10:14:52</text>
+  <text x="30" y="398" fill="#4b5563" font-size="12">卡片每 10 分钟自动更新 · 生成于北京时间 2026-12-03 08:43:22</text>
 </svg>
